@@ -1,0 +1,2 @@
+# Keep the raw bank files byte-for-byte (LF line endings, read by LOAD DATA ... LINES TERMINATED BY '\n')
+*.asc -text
