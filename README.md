@@ -5,6 +5,8 @@ Kingbert Novrian Suwono, 2802434655.
 
 The project builds an end-to-end data warehouse for a retail bank (case 3, Digital Banking Services) from the real, anonymised records of a Czech bank, 1993 to 1998. It goes from the bank's raw files to a 3NF operational database, an ETL process, a star schema (fact constellation), two OLAP cubes, an Excel BI prototype and an interactive HTML dashboard.
 
+**Live dashboard:** https://afterveils.github.io/edw-2802434655/dashboard/Berka_Bank_Dashboard.html
+
 ## Repository contents
 
 | Path | Contents |
@@ -117,7 +119,7 @@ The files are semicolon-separated text with a header row and quoted strings, exa
 ### BI prototype and dashboard
 
 - **Excel:** open `Berka_Bank_BI_Prototype.xlsx`. The `Dashboard` sheet has the KPIs and charts; the `PT1_*` and `PT2_*` sheets hold the 7 pivot tables, with filter fields for slicing and dicing. After editing `Cube1_Data` or `Cube2_Data`, right-click a pivot and choose Refresh.
-- **HTML:** open `dashboard/Berka_Bank_Dashboard.html` in any modern browser. It needs no server or internet connection: the aggregated cube data is embedded in the file. It has year and region filters, a tab per cube, hover tooltips, a table view for every chart, drill-down from region to district on negative-balance postings, and light and dark modes.
+- **HTML:** open the [live dashboard on GitHub Pages](https://afterveils.github.io/edw-2802434655/dashboard/Berka_Bank_Dashboard.html), or open `dashboard/Berka_Bank_Dashboard.html` locally in any modern browser. It needs no server or internet connection: the aggregated cube data is embedded in the file. It has year and region filters, a tab per cube, hover tooltips, a table view for every chart, drill-down from region to district on negative-balance postings, and light and dark modes.
 
 ## Data warehouse design
 
